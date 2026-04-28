@@ -1,0 +1,9 @@
+{
+  "name": "StepOne",
+  "description": "A luxury, minimalist step counter with meditative animations and milestone rewards.",
+  "requestFramePermissions": [
+    "accelerometer",
+    "gyroscope"
+  ],
+  "majorCapabilities": []
+}

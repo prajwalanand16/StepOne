@@ -1,0 +1,26 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "Stores user step data and subscription status.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "isPremium": { "type": "boolean" },
+        "dailySteps": { "type": "integer" },
+        "dailyGoal": { "type": "integer" },
+        "lastReset": { "type": "string", "format": "date-time" },
+        "subscriptionId": { "type": "string" },
+        "customerId": { "type": "string" }
+      },
+      "required": ["userId", "isPremium", "dailySteps"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User specific data locked to the owner."
+    }
+  }
+}
